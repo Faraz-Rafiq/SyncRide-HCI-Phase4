@@ -1,4 +1,4 @@
-# SyncRide — HCI Phase 4 (Vercel edition)
+# SyncRide — HCI Phase 4 
 
 This is the Vercel migration of the team’s mobile-first high-fidelity application. It extends the existing prototype to city-wide shared travel: selectable or custom Pakistani cities, arbitrary pickup and drop-off points, city-aware route matching, selectable capacity, planned polls and instant rides. The interface follows the team’s original Figma high-fidelity design system: navy background, slate cards, sky-blue primary actions, teal secondary actions, Inter body text, Outfit headings, 16 px spacing and 12/16 px component radii. The Home screen retains the group-confirmation card and Plan a Ride / Ride Now actions in the original order; city controls and city-wide route suggestions extend the design without restricting it to campus rides. It is a **fictional classroom demonstration**, not a ride booking service.
 
